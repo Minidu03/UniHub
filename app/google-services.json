@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79619073277",
+    "project_id": "unihub-14f5f",
+    "storage_bucket": "unihub-14f5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79619073277:android:7125545050179b66afca94",
+        "android_client_info": {
+          "package_name": "com.minidu03.unihub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCmTjgw9QPPgE_dXd_tYa0qufhG_J9DEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
